@@ -18,7 +18,7 @@ main {
 }
 
 
-#conteudo {
+#conteudo {p
     padding: 20px;
     font-size: 1.5rem;
     margin: 10px;
@@ -60,4 +60,14 @@ body::before {
 
   filter: blur(8px);
   z-index: -1;
+}
+
+#rocketseat {
+    text-align: center;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    color: purple;
+    font-weight: bolder;
+    background-color: #333;
+    width: 300px;
 }
